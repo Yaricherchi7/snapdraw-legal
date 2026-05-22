@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snapdraw Privacy Policy</title>
+    <link rel="stylesheet" href="./site.css" />
+  </head>
+  <body>
+    <main class="site">
+      <header class="masthead">
+        <a class="brand" href="./">Snapdraw</a>
+        <nav class="nav" aria-label="Legal pages">
+          <a href="./terms.html">Terms</a>
+          <a href="./privacy.html">Privacy</a>
+        </nav>
+      </header>
+
+      <article class="policy">
+        <p class="eyebrow">Privacy Policy</p>
+        <h1>Snapdraw Privacy Policy</h1>
+        <p class="meta">Last updated: May 22, 2026</p>
+
+        <p>
+          This Privacy Policy explains the app-specific data practices for
+          Snapdraw, a Reddit Devvit app that runs a live contest room inside
+          Reddit. Reddit and Devvit also process information under their own
+          platform terms and privacy notices.
+        </p>
+
+        <h2>Data Snapdraw uses</h2>
+        <p>
+          Snapdraw uses the minimum Reddit and Devvit context needed to run a
+          live room and moderator-controlled draw:
+        </p>
+        <ul>
+          <li>
+            Reddit and Devvit context such as the current post, subreddit, user
+            identifier, username, and moderator status.
+          </li>
+          <li>
+            Presence state for joined users, including username, role, room
+            position, and avatar orientation.
+          </li>
+          <li>
+            Chat text and emote selections that users choose to send in the
+            room.
+          </li>
+          <li>
+            Lottery state, including draw configuration, selected winners, and
+            the last eligible participant snapshot used for the wheel reveal.
+          </li>
+        </ul>
+
+        <h2>How Snapdraw uses data</h2>
+        <ul>
+          <li>To join a user to the correct Reddit post room.</li>
+          <li>To render realtime movement, chat bubbles, and emotes.</li>
+          <li>To identify moderators who can operate draw controls.</li>
+          <li>To select winners from the eligible joined participant pool.</li>
+          <li>To rate-limit room chat and emote sends.</li>
+        </ul>
+
+        <h2>Storage and retention</h2>
+        <p>
+          Snapdraw stores short-lived app state in Devvit-hosted Redis and
+          broadcasts room updates through Devvit Realtime.
+        </p>
+        <ul>
+          <li>
+            Presence state is retained for up to five minutes after the room
+            stops refreshing it, and active rooms refresh that expiration.
+          </li>
+          <li>
+            Chat and emote rate-limit keys expire after about two seconds.
+          </li>
+          <li>
+            Lottery sessions expire after up to twenty-four hours unless a
+            moderator resets the current session earlier.
+          </li>
+          <li>
+            Snapdraw does not store a separate chat history or emote history in
+            its app storage.
+          </li>
+        </ul>
+
+        <h2>Sharing and external services</h2>
+        <p>
+          Snapdraw does not sell redditor data and does not use external HTTP
+          services for its current app flow. Room updates are shared with users
+          in the same Snapdraw post through Reddit and Devvit features so the
+          live experience can work.
+        </p>
+
+        <h2>Your choices</h2>
+        <ul>
+          <li>
+            You can leave a Snapdraw room by closing the experience or leaving
+            the post.
+          </li>
+          <li>You choose whether to send chat text or emotes in the room.</li>
+          <li>
+            Subreddit moderators control whether Snapdraw is installed in their
+            community and whether a lottery session is reset.
+          </li>
+        </ul>
+
+        <h2>Children and sensitive data</h2>
+        <p>
+          Do not use Snapdraw to submit passwords, financial data, health data,
+          or other sensitive personal information. Snapdraw is not intended to
+          collect data from anyone who is not permitted to use Reddit.
+        </p>
+
+        <h2>Policy updates</h2>
+        <p>
+          This policy may be updated when Snapdraw changes its functionality,
+          data handling, or legal obligations. The updated date above identifies
+          the current version.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          Questions about Snapdraw privacy can be sent to Reddit user
+          <a href="https://www.reddit.com/user/ddux7">u/ddux7</a>.
+        </p>
+      </article>
+    </main>
+  </body>
+</html>
